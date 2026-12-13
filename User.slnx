@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../User.Web/User.Web.csproj" />
+  <Project Path="User.Service.csproj" />
+</Solution>
