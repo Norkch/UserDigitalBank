@@ -1,4 +1,10 @@
-<Solution>
-  <Project Path="../User.Web/User.Web.csproj" />
-  <Project Path="User.Service.csproj" />
+﻿<Solution>
+  <Folder Name="/Database/">
+    <Project Path="UsersDB/UsersDB.sqlproj" Id="961753a5-6a39-4db6-a57b-46db5c6464be">
+      <Build />
+      <Deploy />
+    </Project>
+  </Folder>
+  <Project Path="User.Service/User.Service.csproj" Id="3836a82a-fe64-4bc3-9a2b-9abc3af06bde" />
+  <Project Path="User.Web/User.Web.csproj" Id="bf1f4e6f-22ec-48ec-8a76-3642851d9790" />
 </Solution>
